@@ -35,8 +35,8 @@ sigma
 	//.CPU("riscv_1stage")
 	//.CPU("riscv_2stage")
 	//.CPU("riscv_3stage")
-	//.CPU("riscv_4stage")
-	.CPU("riscv_5stage")
+	.CPU("riscv_4stage")
+//	.CPU("riscv_5stage")
 	//.CPU("riscv_6stage")
 
 	, .UDM_RTX_EXTERNAL_OVERRIDE("YES")
@@ -44,7 +44,7 @@ sigma
 	, .delay_test_flag(0)
 	
 	, .mem_init_type("elf")
-	, .mem_init_data("../../sw/apps/heartbeat_variable.riscv")
+	, .mem_init_data("../../../../../../../sw/apps/fft.riscv")
 	, .mem_size(8192)
 ) sigma (
 	.clk_i(CLK)
@@ -127,7 +127,7 @@ begin
 	//udm.wr32(CSR_LED_ADDR, 32'hdeadbeef);
 	//udm.rd32(CSR_SW_ADDR);
 	
-	WAIT(50000);
+	repeat (5) WAIT(50000);
 
 	$display ("### TEST PROCEDURE FINISHED ###");
 	$stop;
