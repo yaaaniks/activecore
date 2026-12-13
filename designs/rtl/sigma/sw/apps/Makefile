@@ -23,6 +23,7 @@ bmarks = \
 	median \
 	qsort \
 	rsort \
+	fft \
 	crc32 \
 	bootloader \
 	dhrystone \

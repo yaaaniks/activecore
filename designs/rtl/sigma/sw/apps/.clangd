@@ -1,0 +1,15 @@
+CompileFlags:
+  CompilationDatabase: None
+  Compiler: riscv64-unknown-elf-gcc
+  Add:
+    - --target=riscv32-unknown-elf
+    - -march=rv32im_zicsr
+    - -mabi=ilp32
+    - -mcmodel=medany
+    - -std=gnu99
+    - -O2
+    - -I../../env
+    - -I../../common
+
+Index:
+  Background: Build
